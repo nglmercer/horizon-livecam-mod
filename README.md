@@ -336,6 +336,19 @@ The desktop view has resizable/collapsible side panels. Tablet and mobile
 keep the preview and timeline first and stack or reflow the tools underneath.
 Timelapse and optional server controls sit below the Inspector's pose fields.
 
+Use the language control to switch between English and Spanish without
+refreshing. The editor defaults to a supported browser language and only
+stores the selected language code. Translation catalogs live in
+[`web/src/i18n/`](web/src/i18n/); new locales must match the English keys and
+interpolation parameters. Player names, project JSON and raw server or
+validation diagnostics are not translated.
+
+Select a key and use the arrow keys (or Home/End) to move the selection.
+Zoom expands the timeline without changing duration. Duplicate inserts a
+copy after the selected key; the server still spaces all keys equally.
+Import asks before replacing existing keys and bookmarks.
+
+
 - **Feedback & help:** the UI is minimalist — essential labels and
   chips only, with explanations in hover/focus tooltips (inline SVG
   icon buttons, no external assets) plus `title`/`aria-label`. Every
